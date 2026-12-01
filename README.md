@@ -23,7 +23,7 @@ No third-party Python packages are required.
 ## Run locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CyberLog-Analyzer.git
+git clone https://github.com/boumahtaamin8-star/CyberLog-Analyzer.git
 cd CyberLog-Analyzer
 python main.py
 ```
